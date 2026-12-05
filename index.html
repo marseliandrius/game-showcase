@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Восемь игр для ПК. Каталог и персональная подборка по жанрам и игровому режиму.">
+    <meta name="theme-color" content="#1b1a18">
+    <title>Главная — Игровая витрина</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="js/home.js"></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">К содержимому</a>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html" aria-label="Игровая витрина — главная">ИГРОВАЯ<span>ВИТРИНА</span></a>
+            <nav class="site-nav" aria-label="Основная навигация">
+                <a href="index.html" aria-current="page">Главная</a>
+                <a href="catalog.html">Каталог</a>
+                <a href="recommendations.html">Моя подборка</a>
+                <a href="preferences.html">Предпочтения</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main" class="container site-main">
+        <noscript><p class="noscript">Для просмотра каталога и подбора игр включите JavaScript в настройках браузера.</p></noscript>
+        <section class="hero" aria-labelledby="home-title">
+            <div class="hero-copy">
+                <h1 id="home-title">Во что поиграть?</h1>
+                <p>Знакомьтесь с играми и находите то, что подходит именно вам. Начните с каталога или выберите любимые жанры.</p>
+                <div class="actions">
+                    <a class="button" href="catalog.html">Смотреть каталог</a>
+                    <a class="button button-secondary" href="preferences.html">Мои предпочтения</a>
+                </div>
+            </div>
+            <a class="hero-game" id="home-hero-link" href="game.html?id=firewatch">
+                <img id="home-cover" src="assets/games/firewatch/screenshot-1.jpg" width="960" height="600" alt="Пейзаж из игры Firewatch" fetchpriority="high">
+                <div class="hero-caption">
+                    <strong>Firewatch</strong>
+                    <span>Приключение в Вайоминге</span>
+                </div>
+            </a>
+        </section>
+
+        <nav class="genre-links" aria-label="Каталог по жанрам">
+            <a href="catalog.html?genre=action">Экшен</a>
+            <a href="catalog.html?genre=strategy">Стратегии</a>
+            <a href="catalog.html?genre=puzzle">Головоломки</a>
+            <a href="catalog.html?genre=adventure">Приключения</a>
+        </nav>
+
+        <section class="section" aria-labelledby="catalog-title">
+            <div class="section-heading">
+                <h2 id="catalog-title">Из каталога</h2>
+                <a class="text-link" href="catalog.html">Все 8 игр</a>
+            </div>
+            <div class="game-grid" id="home-games"></div>
+        </section>
+
+        <section class="section personal-banner" aria-labelledby="personal-title">
+            <div>
+                <h2 id="personal-title">Своя подборка</h2>
+                <p id="home-preferences">Выберите любимые жанры и режим игры — сохраним их для следующих посещений.</p>
+            </div>
+            <a class="button button-secondary" id="home-selection-link" href="preferences.html">Выбрать предпочтения</a>
+        </section>
+    </main>
+
+</body>
+</html>
+

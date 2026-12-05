@@ -1,0 +1,61 @@
+ИСТОЧНИКИ — ИГРОВАЯ ВИТРИНА
+Дата обращения: 1 декабря 2026 года.
+Описания написаны для учебного проекта по сведениям страниц игр в Steam.
+Обложки и два снимка каждой игры взяты из материалов этих страниц; права на изображения принадлежат соответствующим правообладателям.
+
+Hades
+Страница: https://store.steampowered.com/app/1145360/?l=russian
+Обложка: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/header.jpg?t=1758127023
+Снимок 1: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_c0fed447426b69981cf1721756acf75369801b31.1920x1080.jpg?t=1758127023
+Снимок 2: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/ss_d60d7b0c4d5b023733e5b62c9a485c489159d8b3.1920x1080.jpg?t=1758127023
+
+Dead Cells
+Страница: https://store.steampowered.com/app/588650/?l=russian
+Обложка: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/588650/header.jpg?t=1779086887
+Снимок 1: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/588650/ss_ac28000ade40cc2fe5c128f32ac98ba33c008a7a.1920x1080.jpg?t=1779086887
+Снимок 2: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/588650/ss_7bde51ea6c8f6289e85ea1d8c1c941e1f8bfee91.1920x1080.jpg?t=1779086887
+
+Sid Meier’s Civilization® VI
+Страница: https://store.steampowered.com/app/289070/?l=russian
+Обложка: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/header.jpg?t=1792718069
+Снимок 1: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/ss_12cc6e1f4084de5bc0f66bfdbe3aaf3e59388b53.1920x1080.jpg?t=1792718069
+Снимок 2: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/ss_6c4a3cfb61f1a9677cf2ac549c2816a4e651f741.1920x1080.jpg?t=1792718069
+
+Into the Breach
+Страница: https://store.steampowered.com/app/590380/?l=russian
+Обложка: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590380/header.jpg?t=1755610784
+Снимок 1: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590380/ss_2aaf13daa3b64ac8f647fc76dd499a621354c673.1920x1080.jpg?t=1755610784
+Снимок 2: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590380/ss_f9c444728d484ac59f6eb82dcc5e3c4eab90b188.1920x1080.jpg?t=1755610784
+
+Portal 2
+Страница: https://store.steampowered.com/app/620/?l=russian
+Обложка: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/faffc0f560786e2f05104a8d2fac837c6969bf13/header.jpg?t=1790187113
+Снимок 1: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/ss_f3f6787d74739d3b2ec8a484b5c994b3d31ef325.1920x1080.jpg?t=1790187113
+Снимок 2: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/ss_6a4f5afdaa98402de9cf0b59fed27bab3256a6f4.1920x1080.jpg?t=1790187113
+
+The Talos Principle
+Страница: https://store.steampowered.com/app/257510/?l=russian
+Обложка: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257510/header.jpg?t=1744327639
+Снимок 1: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257510/ss_8061dc63743404a7829eabdd47590421652c318d.1920x1080.jpg?t=1744327639
+Снимок 2: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257510/ss_56f8a07f7c2ac684cfec3b17bc0668c24b905b4b.1920x1080.jpg?t=1744327639
+
+Firewatch
+Страница: https://store.steampowered.com/app/383870/?l=russian
+Обложка: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/383870/41a7d0ff4c2dab4ed69c53c9a29c931e6f62948d/header.jpg?t=1755789801
+Снимок 1: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/383870/ss_80432f2d4f4192017115c23e7dff090df95b204a.1920x1080.jpg?t=1755789801
+Снимок 2: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/383870/ss_c7e16bc8d5a6d40ab1f7c339395d26d8f6eb57ff.1920x1080.jpg?t=1755789801
+
+Stray
+Страница: https://store.steampowered.com/app/1332010/?l=russian
+Обложка: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/71daca1910d664d31240b9623a495e0c0828807f/header.jpg?t=1785424330
+Снимок 1: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/ss_88e209a90c2039fa76bca6fa08c641365be38d50.1920x1080.jpg?t=1785424330
+Снимок 2: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/ss_e8f0cbd5efdba352e89c4cfcee3fe991a1e1be8a.1920x1080.jpg?t=1785424330
+
+Шрифт Source Sans 3 — Adobe, SIL Open Font License 1.1. Лицензия: assets/fonts/OFL.txt.
+https://github.com/google/fonts/tree/main/ofl/sourcesans3
+
+Техническая документация:
+MDN — JavaScript-модули: https://developer.mozilla.org/ru/docs/Web/JavaScript/Guide/Modules
+MDN — localStorage: https://developer.mozilla.org/ru/docs/Web/API/Window/localStorage
+MDN — CSS Grid: https://developer.mozilla.org/ru/docs/Web/CSS/Guides/Grid_layout
+MDN — медиазапросы: https://developer.mozilla.org/ru/docs/Web/CSS/Guides/Media_queries/Using

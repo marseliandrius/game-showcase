@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Сохраните любимые жанры и игровой режим для персональной подборки.">
+    <meta name="theme-color" content="#1b1a18">
+    <title>Предпочтения — Игровая витрина</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="js/preferences.js"></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">К содержимому</a>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html" aria-label="Игровая витрина — главная">ИГРОВАЯ<span>ВИТРИНА</span></a>
+            <nav class="site-nav" aria-label="Основная навигация">
+                <a href="index.html">Главная</a>
+                <a href="catalog.html">Каталог</a>
+                <a href="recommendations.html">Моя подборка</a>
+                <a href="preferences.html" aria-current="page">Предпочтения</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main" class="container site-main">
+        <noscript><p class="noscript">Для просмотра каталога и подбора игр включите JavaScript в настройках браузера.</p></noscript>
+        <div class="page-heading">
+            <h1>Ваши предпочтения</h1>
+            <p>Отметьте, что вам интересно. По этому выбору составим персональную подборку.</p>
+        </div>
+
+        <div class="preferences-layout">
+            <form class="preferences-form" id="preferences-form">
+                <fieldset>
+                    <legend>Любимые жанры</legend>
+                    <div class="choice-grid" id="genre-choices"></div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Как хотите играть?</legend>
+                    <div class="radio-group">
+                        <label class="choice">
+                            <input type="radio" name="mode" value="any" checked>
+                            <span>Любой режим</span>
+                        </label>
+                        <label class="choice">
+                            <input type="radio" name="mode" value="single">
+                            <span>В одиночку</span>
+                        </label>
+                        <label class="choice">
+                            <input type="radio" name="mode" value="coop">
+                            <span>В кооперативе</span>
+                        </label>
+                    </div>
+                </fieldset>
+
+                <div class="actions form-actions">
+                    <button class="button" type="submit">Сохранить предпочтения</button>
+                    <button class="button-text" id="reset-preferences" type="button">Сбросить настройки</button>
+                </div>
+                <p class="status-message" id="save-status" role="status" aria-live="polite"></p>
+                <a class="saved-link" id="saved-selection-link" href="recommendations.html" hidden>Открыть мою подборку</a>
+            </form>
+
+            <aside class="help-panel" aria-labelledby="help-title">
+                <h2 id="help-title">Как устроен подбор</h2>
+                <p>Игра попадёт в подборку, если подходит хотя бы к одному выбранному жанру и поддерживает выбранный режим.</p>
+                <p>Например, сочетание головоломок и совместной игры поможет найти игру для вечера с другом.</p>
+            </aside>
+        </div>
+    </main>
+
+</body>
+</html>
+
